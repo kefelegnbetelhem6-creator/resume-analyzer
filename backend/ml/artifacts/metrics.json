@@ -1,0 +1,17 @@
+{
+  "dataset": "resume_dataset.csv",
+  "n_samples": 1600,
+  "classes": [
+    "Data Analyst",
+    "Data Engineer",
+    "DevOps Engineer",
+    "Frontend Developer",
+    "Full Stack Engineer",
+    "Machine Learning Engineer",
+    "NLP Engineer",
+    "Python Developer"
+  ],
+  "cv_accuracy_mean": 0.9891,
+  "test_accuracy": 0.9938,
+  "test_f1_weighted": 0.9937
+}

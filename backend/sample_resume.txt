@@ -1,0 +1,35 @@
+# JOHN DOE
+
+**Junior Software Developer**
+
+Email: [john.doe@example.com](mailto:john.doe@example.com)
+Phone: +251911123456
+
+## Professional Summary
+
+Motivated Information Technology graduate interested in software development, artificial intelligence, and data analysis.
+
+## Education
+
+Bachelor of Science in Information Technology
+
+## Technical Skills
+
+Python, JavaScript, React, FastAPI, HTML, CSS, MySQL, Machine Learning, Natural Language Processing (NLP), Pandas, Git, REST API.
+
+## Projects
+
+**Resume Analyzer and Job Recommendation System**
+Developed a student project using React, FastAPI, Python, NLP, and machine learning to analyze resumes and recommend relevant jobs.
+
+**Portfolio Website**
+Built a responsive personal portfolio using HTML, CSS, and JavaScript.
+
+## Experience
+
+Software Developer Intern
+Worked on web development, API integration, database operations, and software testing.
+
+## Languages
+
+English, Amharic
